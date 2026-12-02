@@ -1,0 +1,112 @@
+{
+  "active_after_registration": true,
+  "branch_states": {
+    "cycle": {
+      "cycle__v1__day_pillar": "辛亥",
+      "cycle__v1__jieqi_phase_quartile": 2,
+      "cycle__v1__month_branch": "亥",
+      "cycle__v1__month_stem": "己",
+      "cycle__v1__prev_jieqi": "小雪"
+    },
+    "liuyao_hash": {
+      "liuyao_hash__v1__base_pattern": "101111",
+      "liuyao_hash__v1__changed_pattern": "101100",
+      "liuyao_hash__v1__moving_count": 2,
+      "liuyao_hash__v1__moving_lines_key": "5-6"
+    },
+    "meihua": {
+      "meihua__v1__base_hexagram_key": "兑/坤",
+      "meihua__v1__body_use_relation": "体生用",
+      "meihua__v1__changed_hexagram_key": "乾/坤",
+      "meihua__v1__moving_line": 6,
+      "meihua__v1__mutual_hexagram_key": "巽/艮"
+    },
+    "qimen": {
+      "qimen__v1__dun_ju_yuan": "阴5|上元",
+      "qimen__v1__duty_landings": "star=9|door=3",
+      "qimen__v1__duty_star_door": "天冲|伤门",
+      "qimen__v1__rotation_state": "star=2|door=0|常态",
+      "qimen__v1__void_relation_state": "day_star=0|day_door=1|hour_star=1|hour_door=0",
+      "qimen__v1__yima_relation_state": "palace=6|star=0|door=0"
+    },
+    "ziping": {
+      "zpzt_route__v3__route_state": "route_unresolved",
+      "zpzt_structure__v4__selected_use_root_bin": "2plus",
+      "zpzt_structure__v4__support_profile": "monthstem_support|dmroot_0|visible_drain_gt_support",
+      "zpzt_structure__v4__wealth_resource_position_resolution": "not_applicable",
+      "zpzt_use__v2__selected_ten_god": "伤官",
+      "zpzt_use__v2__selection_mode": "primary_untransmitted_default"
+    }
+  },
+  "calendar_status": "candidate_session_unconfirmed",
+  "candidate_branches": [
+    "cycle",
+    "ziping",
+    "qimen",
+    "meihua"
+  ],
+  "code_commit": "208f3abb93586b086b7f5024c927b2f2c3fd9a7d",
+  "confirmatory_eligible": true,
+  "date": "2026-12-03",
+  "family_id": "META_FWD_001",
+  "forecast_labels": {
+    "baseline": "down",
+    "cycle": "down",
+    "liuyao_hash": "down",
+    "meihua": "down",
+    "qimen": "down",
+    "ziping": "up"
+  },
+  "forward_start": "2026-08-17",
+  "generated_at": "2026-12-03T00:47:31.394235+08:00",
+  "market_manifest": {
+    "canonical_sha256": "a2b7af8899f395be34969fd9279001162e764c8a69735667d8c1c2af84ba5537",
+    "fetched_at_utc": "2026-12-02T16:47:32.529384+00:00",
+    "first_date": "1990-12-19",
+    "last_date": "2026-12-02",
+    "requested_end": "20261202",
+    "requested_start": "19901219",
+    "rows": 8776,
+    "source": "AKShare / Sina index history",
+    "source_method": "ak.stock_zh_index_daily",
+    "source_version": "1.18.84",
+    "symbol": "000001"
+  },
+  "negative_controls": [
+    "liuyao_hash"
+  ],
+  "precommitted_before_anchor": true,
+  "predictions": {
+    "baseline": {
+      "best_C": 0.01,
+      "prob_up": 0.46855207104583707
+    },
+    "cycle": {
+      "best_C": 0.01,
+      "prob_up": 0.48169474963288517
+    },
+    "liuyao_hash": {
+      "best_C": 0.01,
+      "prob_up": 0.47436432033493864
+    },
+    "meihua": {
+      "best_C": 0.01,
+      "prob_up": 0.48333916750550693
+    },
+    "qimen": {
+      "best_C": 0.01,
+      "prob_up": 0.4801947149960858
+    },
+    "ziping": {
+      "best_C": 0.01,
+      "prob_up": 0.5033985791621048
+    }
+  },
+  "provider": "sina",
+  "schema_version": 1,
+  "session_anchor": "2026-12-03T09:25:00+08:00",
+  "symbol": "000001",
+  "training_last_market_date": "2026-12-02",
+  "training_rows": 8755,
+  "version": 1
+}
