@@ -92,9 +92,7 @@
   "market_coverage": 0.9324324324324325,
   "market_sessions_in_scored_span": 74,
   "outcome_source": "immutable_realization_ledger",
-  "realizations_created_now": [
-    "2026-12-04.json"
-  ],
+  "realizations_created_now": [],
   "schema_version": 2,
   "sessions_until_gate": 431,
   "settled_sessions": 69,
