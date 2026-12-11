@@ -1,9 +1,9 @@
 {
   "canonical_sha256": "c9bc76078ea3373757185f5cf1bbf16392b28d8158be17050ef81d7d8ea3bee6",
-  "fetched_at_utc": "2026-12-10T11:24:37.213530+00:00",
+  "fetched_at_utc": "2026-12-11T03:48:04.685079+00:00",
   "first_date": "2026-08-03",
   "last_date": "2026-12-10",
-  "requested_end": "20261210",
+  "requested_end": "20261211",
   "requested_start": "20260801",
   "rows": 88,
   "source": "AKShare / Sina index history",
