@@ -26,17 +26,17 @@
   },
   "hypothesis_id": "ZIPING_FWD_001",
   "hypothesis_version": 1,
-  "last_scored_date": "2026-12-21",
+  "last_scored_date": "2026-12-22",
   "max_shift_null_beta_bps": null,
-  "non_signal_mean_return": -0.0009118900201051626,
-  "non_signal_sessions": 65,
+  "non_signal_mean_return": -0.0010008061328454457,
+  "non_signal_sessions": 66,
   "provider": "sina",
-  "raw_mean_difference": -0.00048346333071912716,
-  "raw_mean_difference_bps": -4.834633307191272,
+  "raw_mean_difference": -0.00039454721797884404,
+  "raw_mean_difference_bps": -3.9454721797884402,
   "reason": "inferential HAC statistics suppressed until the frozen total/signal sample gate is reached",
   "rule": "zpzt__v1__month_primary_ten_god == 偏财 predicts positive ret_fwd_1",
   "schema_version": 1,
-  "second_half_raw_difference_bps": 14.923201210566633,
+  "second_half_raw_difference_bps": 16.92530333784959,
   "shift_null_hac": {
     "17": {
       "coefficient": null,
@@ -64,5 +64,5 @@
   "signal_sessions": 9,
   "status": "COLLECTING",
   "target": "ret_fwd_1",
-  "total_scored_sessions": 74
+  "total_scored_sessions": 75
 }
