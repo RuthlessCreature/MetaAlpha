@@ -86,15 +86,13 @@
       "windows_logloss_improved": 1
     }
   },
-  "eligible_records": 84,
+  "eligible_records": 85,
   "family_id": "META_FWD_001",
   "gate_locked": false,
   "market_coverage": 0.8666666666666667,
   "market_sessions_in_scored_span": 90,
   "outcome_source": "immutable_realization_ledger",
-  "realizations_created_now": [
-    "2026-12-28.json"
-  ],
+  "realizations_created_now": [],
   "schema_version": 2,
   "sessions_until_gate": 422,
   "settled_sessions": 78,
