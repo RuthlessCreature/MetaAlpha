@@ -1,0 +1,29 @@
+{
+  "close": 3583.569,
+  "date": "2026-12-30",
+  "family_id": "META_FWD_001",
+  "market_manifest": {
+    "canonical_sha256": "9b30f47a2c666b3f6ff20ce62eb0cc0705552cef038d5307af0e93848de84020",
+    "fetched_at_utc": "2026-12-30T17:58:55.056893+00:00",
+    "first_date": "2026-08-03",
+    "last_date": "2026-12-30",
+    "requested_end": "20261231",
+    "requested_start": "20260801",
+    "rows": 102,
+    "source": "AKShare / Sina index history",
+    "source_method": "ak.stock_zh_index_daily",
+    "source_version": "1.18.84",
+    "symbol": "000001"
+  },
+  "prediction_file": "forward/META_FWD_001/predictions/2026-12-30.json",
+  "prediction_sha256": "b7cfce12eb828b4c7b43b6a32fde950405d407dc3682ab9c401a76ab6617e633",
+  "previous_close": 3562.502,
+  "previous_market_date": "2026-12-29",
+  "provider": "sina",
+  "realized_direction": 1,
+  "realized_return": 0.005913540539766782,
+  "schema_version": 1,
+  "settled_at": "2026-12-31T01:58:55.067594+08:00",
+  "symbol": "000001",
+  "target": "same_session_close_to_close_direction"
+}
